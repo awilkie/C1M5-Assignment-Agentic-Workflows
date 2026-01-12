@@ -1,0 +1,9 @@
+aisuite
+ipython
+requests
+python-dotenv
+tavily-python
+wikipedia
+openai
+google-generativeai
+google-cloud-aiplatform
